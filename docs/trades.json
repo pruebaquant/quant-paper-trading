@@ -3483,11 +3483,11 @@
     "vol_scalar": 1.0,
     "vol_method": "equal_weight",
     "vol_annual": null,
-    "status": "open",
-    "exit_date": null,
-    "exit_price": null,
-    "ret": null,
-    "ret_net": null,
+    "status": "win",
+    "exit_date": "2026-12-03",
+    "exit_price": 32.21,
+    "ret": 9.932,
+    "ret_net": 9.882,
     "pnl_usd": null,
     "tc_usd": null,
     "registered_by": "auto",
@@ -3513,6 +3513,7 @@
     "open_price": 29.29,
     "slippage_pct": -0.0341,
     "slippage_usd": -3.41,
-    "entry_price_real": 29.29
+    "entry_price_real": 29.29,
+    "closed_by": "auto"
   }
 ]
