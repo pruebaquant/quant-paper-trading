@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T20:48:45.645481Z",
-  "date": "2026-12-02",
-  "zscore": -0.984,
+  "generated_at": "2026-12-04T10:29:19.606613Z",
+  "date": "2026-12-03",
+  "zscore": -0.752,
   "system_active": false,
   "n_signals": 0,
   "signals": [],
-  "closed_today": 1,
+  "closed_today": 0,
   "spy_ret_today": null,
   "risk_free_annual": 5.0,
   "dq_issues": 1
