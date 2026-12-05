@@ -1,17 +1,5 @@
 [
   {
-    "generated_at": "2026-07-30T22:00:18.256549Z",
-    "date": "2026-07-29",
-    "zscore": 0.73,
-    "system_active": true,
-    "n_signals": 0,
-    "signals": [],
-    "closed_today": 0,
-    "spy_ret_today": null,
-    "risk_free_annual": 5.0,
-    "dq_issues": 1
-  },
-  {
     "generated_at": "2026-07-31T21:59:05.587459Z",
     "date": "2026-07-30",
     "zscore": 0.482,
@@ -2932,6 +2920,18 @@
     "generated_at": "2026-12-04T10:29:19.606613Z",
     "date": "2026-12-03",
     "zscore": -0.752,
+    "system_active": false,
+    "n_signals": 0,
+    "signals": [],
+    "closed_today": 0,
+    "spy_ret_today": null,
+    "risk_free_annual": 5.0,
+    "dq_issues": 1
+  },
+  {
+    "generated_at": "2026-12-05T02:44:02.779440Z",
+    "date": "2026-12-04",
+    "zscore": -0.703,
     "system_active": false,
     "n_signals": 0,
     "signals": [],
